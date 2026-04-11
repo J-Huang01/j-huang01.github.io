@@ -88,14 +88,6 @@ Mingchen Li, Zaifu Zhan, Han Yang, Yongkang Xiao, **Jiatan Huang**, Rui Zhang
 </div>
 </div>
 
-<div class='paper-box-no-image' markdown="1">
-
-<span style="display:inline-block;padding:0.15em 0.7em;color:white;background-color:#00369f;font-size:0.8em;margin-right:0.5em;vertical-align:middle;">Neurol. Clin. Pract.</span> [Accelerating Medical Record Data Abstraction and Analysis in Muscular Dystrophy: Large Language Models and International Classification of Diseases Codes](https://doi.org/10.1212/CPJ.0000000000200542)
-
-Hanyin Zhou, Gita Rajamani, **Jiatan Huang**, Melissa Jorand-Fletcher, Yusra Mohamed, et al.
-
-</div>
-
 <!-- # 🎖 Honors and Awards -->
 
 <!-- </div>
