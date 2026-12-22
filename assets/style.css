@@ -109,7 +109,6 @@ ol.pubs li {
   margin: 0 -14px; padding: 14px; border-radius: 12px; transition: background .2s;
 }
 ol.pubs li:hover { background: var(--hover); }
-ol.pubs li:target { background: var(--tint); box-shadow: inset 3px 0 var(--accent); }
 ol.pubs li > :not(.venue) { grid-column: 2; }
 .title { display: block; margin-bottom: 3px; color: var(--ink); font-weight: 700; line-height: 1.45; transition: color .15s; }
 .title:hover { color: var(--accent); text-decoration: none; }
