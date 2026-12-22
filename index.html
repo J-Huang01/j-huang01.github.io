@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jiatan Huang</title>
-  <meta name="description" content="Jiatan Huang, Ph.D. student in Computer Science at the University of Connecticut, working on agentic AI and AI for healthcare.">
+  <meta name="description" content="Jiatan Huang, Ph.D. student in Computer Science at the University of Connecticut, studies how LLM agents use evidence, collaborate, and ask users for clarification under uncertainty.">
   <meta name="theme-color" content="#ffffff">
 
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
@@ -53,49 +53,52 @@
     <p class="subtitle">Ph.D. Student · Computer Science · University of Connecticut</p>
 
     <div class="prose">
-      <p>Hello, I'm Jiatan Huang, a second-year Ph.D. student in Computer Science at the <a href="https://uconn.edu/">University of Connecticut</a>, advised by <a href="https://chuxuzhang.github.io/">Prof. Chuxu Zhang</a>. Before joining UConn, I earned my Bachelor's degree in Computer Science from the University of Minnesota–Twin Cities. My research focuses on two directions.</p>
+      <p>I’m a second-year Ph.D. student at the <a href="https://uconn.edu/">University of Connecticut</a>, advised by <a href="https://chuxuzhang.github.io/">Prof. Chuxu Zhang</a>. I earned my B.S. in Computer Science at the University of Minnesota, Twin Cities.</p>
 
-      <h3>Agentic AI</h3>
-      <p>I build <b>LLM-based agents</b> and <b>multi-agent systems</b> that can reason, collaborate, and use external knowledge to solve complex tasks. My research on <b>agent uncertainty</b> focuses on confidence calibration and uncertainty-aware decision-making to make individual agents and their collaborations more reliable. I also study <b>interactive intent alignment</b>: how agents can clarify users' goals and constraints, decide when to ask questions, and use the answers to guide their actions.</p>
+      <p>I study <b>reliable agentic AI</b>. When does an LLM agent know enough to act? I explore how agents make decisions under uncertainty by drawing on documents, other agents, and the people they assist.</p>
 
-      <h3>AI for Healthcare</h3>
-      <p>I develop <b>AI for medicine and healthcare</b>, from large language models and benchmarks to knowledge-grounded reasoning. My goal is to build trustworthy AI that helps address real-world health challenges.</p>
+      <h3>Which evidence matters?</h3>
+      <p>A meal plan can meet someone’s nutritional needs yet rely on foods they can’t get. I built <a href="#glen-bench">GLEN-Bench</a> to test whether models consider both nutrition and food access. <a href="#ritek">RiTeK</a> tests how models combine medical text with facts from a knowledge graph. Our <a href="#in-context-optimization">in-context optimization</a> method helps models use retrieved evidence without updating their weights.</p>
 
-      <p>Beyond these two directions, I am broadly interested in <b>graph neural networks</b> and <b>information retrieval</b>. For more details, please see my <a href="Jiatan_Huang_resume.pdf">CV</a>.</p>
+      <h3>When does a second opinion help?</h3>
+      <p><a href="#evolverouter">EvolveRouter</a> learns which agents to consult for each question. Agreement can be misleading if one agent persuades others to repeat a mistake. My <a href="#counterfactual-graph">calibration method</a> compares the group’s answers with and without discussion to estimate how much to trust its consensus.</p>
+
+      <h3>When should an agent ask the user?</h3>
+      <p>Only you can say whether a shorter flight is worth a higher fare. In <a href="#cleat">CLEAT</a>, I use <b>reinforcement learning</b> during LLM post-training to teach agents when to ask for clarification. For the same request, we compare how well the agent does with and without a follow-up question.</p>
     </div>
-    <p class="notice"><i class="fa-solid fa-briefcase"></i>Actively seeking a Research Scientist internship opportunity for Summer 2027.</p>
+    <p class="notice"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>I’m seeking a Summer 2027 internship as a Research Scientist or Applied Scientist. <a href="Jiatan_Huang_resume.pdf">View my CV</a></span></p>
   </section>
 
   <section class="section" id="education">
     <h2>Education</h2>
     <div class="rows">
-      <div class="row"><span class="k">2025.08 – 2030.06<small>expected</small></span><div class="v logo"><img class="cover" src="images/uconn.png" alt=""><div><strong>Ph.D. in Computer Science</strong><span>University of Connecticut · Advisor: Prof. Chuxu Zhang</span></div></div></div>
+      <div class="row"><span class="k">2025.08 – 2029.05<small>expected</small></span><div class="v logo"><img class="cover" src="images/uconn.png" alt=""><div><strong>Ph.D. in Computer Science</strong><span>University of Connecticut · Advisor: Prof. Chuxu Zhang</span></div></div></div>
       <div class="row"><span class="k">2021.09 – 2024.05</span><div class="v logo"><img class="contain" src="images/umn.png" alt=""><div><strong>B.S. in Computer Science</strong><span>University of Minnesota, Twin Cities</span></div></div></div>
     </div>
   </section>
 
   <section class="section" id="publications">
     <h2>Publications</h2>
-    <p class="note">* equal contribution. Complete list on <a href="https://scholar.google.com/citations?user=wUE_AmQAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+    <p class="note">* Equal contribution. Complete list on <a href="https://scholar.google.com/citations?user=wUE_AmQAAAAJ&amp;hl=en">Google Scholar</a>.</p>
 
     <h3 class="group">Agentic AI <small>6</small></h3>
     <ol class="pubs">
-      <li>
+      <li id="cleat">
         <span class="venue">ICLR 2027</span>
         <a class="title" href="https://arxiv.org/pdf/2610.12655">CLEAT: Learning Value-Guided Clarification for Interactive Agents</a>
         <p class="authors"><b>Jiatan Huang</b>, Zheyuan Zhang, Ziming Li, Tianyi Ma, Mingchen Li, Yanfang Ye, Chuxu Zhang</p>
         <div class="meta"><a class="tag pdf" href="https://arxiv.org/pdf/2610.12655"><i class="fa-regular fa-file-pdf"></i>PDF</a></div>
       </li>
-      <li>
+      <li id="counterfactual-graph">
         <span class="venue pre">arXiv preprint 2026</span>
         <a class="title" href="https://arxiv.org/pdf/2605.30653">Counterfactual Graph for Multi-Agent LLM Calibration</a>
         <p class="authors"><b>Jiatan Huang</b>, Mingchen Li, Ziming Li, Sunjae Kwon, Hong Yu, Chuxu Zhang</p>
         <div class="meta"><a class="tag pdf" href="https://arxiv.org/pdf/2605.30653"><i class="fa-regular fa-file-pdf"></i>PDF</a><a class="tag code" href="https://github.com/J-Huang01/Counterfactual-Graph-Calibration-for-Multi-Agent-LLMs"><i class="fa-brands fa-github"></i>Code</a></div>
       </li>
-      <li>
+      <li id="evolverouter">
         <span class="venue">EACL 2027 Findings</span>
         <a class="title" href="https://arxiv.org/pdf/2604.05149">EvolveRouter: Co-Evolving Routing and Prompt for Multi-Agent Question Answering</a>
-        <p class="authors"><b>Jiatan Huang</b>, Zheyuan Zhang, Kaiwen Shi, Yanfang Ye, Chuxu Zhang</p>
+        <p class="authors"><b>Jiatan Huang*</b>, Zheyuan Zhang*, Kaiwen Shi, Yanfang Ye, Chuxu Zhang</p>
         <div class="meta"><a class="tag pdf" href="https://arxiv.org/pdf/2604.05149"><i class="fa-regular fa-file-pdf"></i>PDF</a><a class="tag code" href="https://github.com/J-Huang01/EvolveRouter"><i class="fa-brands fa-github"></i>Code</a></div>
       </li>
       <li>
@@ -120,13 +123,13 @@
 
     <h3 class="group">AI for Healthcare <small>6</small></h3>
     <ol class="pubs">
-      <li>
+      <li id="ritek">
         <span class="venue">ACL 2026 Findings</span>
         <a class="title" href="https://arxiv.org/pdf/2410.13987">RiTeK: A Dataset for Large Language Models Complex Reasoning over Textual Knowledge Graphs in Medicine</a>
         <p class="authors"><b>Jiatan Huang</b>, Mingchen Li, Zonghai Yao, Dawei Li, Yuxin Zhang, Zhichao Yang, Yongkang Xiao, Feiyun Ouyang, Xiaohan Li, Shuo Han, Hong Yu</p>
         <div class="meta"><a class="tag pdf" href="https://arxiv.org/pdf/2410.13987"><i class="fa-regular fa-file-pdf"></i>PDF</a><a class="tag code" href="https://github.com/ToneLi/Medical-Textual-KG-Reasoning-Benchmark"><i class="fa-brands fa-github"></i>Code</a></div>
       </li>
-      <li>
+      <li id="glen-bench">
         <span class="venue">TMLR</span>
         <a class="title" href="https://arxiv.org/pdf/2601.18106">GLEN-Bench: A Graph-Language based Benchmark for Nutritional Health</a>
         <p class="authors"><b>Jiatan Huang</b>, Zheyuan Zhang, Tianyi Ma, Mingchen Li, Yaning Zheng, Yanfang Ye, Chuxu Zhang</p>
@@ -160,7 +163,7 @@
 
     <h3 class="group">Retrieval &amp; Graph Learning <small>2</small></h3>
     <ol class="pubs">
-      <li>
+      <li id="in-context-optimization">
         <span class="venue">NeurIPS 2026</span>
         <a class="title" href="https://arxiv.org/pdf/2605.26356">In-Context Optimization for Retrieval-Augmented Generation: A Gradient-Descent Perspective</a>
         <p class="authors">Mingchen Li*, <b>Jiatan Huang*</b>, Chuxu Zhang, Liang Zhao, Hong Yu</p>
@@ -198,7 +201,7 @@
     </div>
   </section>
 
-  <footer>© 2026 Jiatan Huang · Last updated November 2026</footer>
+  <footer>© 2026 Jiatan Huang · Last updated December 2026</footer>
 </main>
 
 </body>
