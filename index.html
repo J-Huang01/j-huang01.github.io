@@ -55,16 +55,11 @@
     <div class="prose">
       <p>I’m a second-year Ph.D. student at the <a href="https://uconn.edu/">University of Connecticut</a>, advised by <a href="https://chuxuzhang.github.io/">Prof. Chuxu Zhang</a>. I earned my B.S. in Computer Science at the University of Minnesota, Twin Cities.</p>
 
-      <p>I study <b>reliable agentic AI</b>. When does an LLM agent know enough to act? I explore how agents make decisions under uncertainty by drawing on documents, other agents, and the people they assist.</p>
-
-      <h3>Which evidence matters?</h3>
-      <p>A meal plan can meet someone’s nutritional needs yet rely on foods they can’t get. I built <a href="#glen-bench">GLEN-Bench</a> to test whether models consider both nutrition and food access. <a href="#ritek">RiTeK</a> tests how models combine medical text with facts from a knowledge graph. Our <a href="#in-context-optimization">in-context optimization</a> method helps models use retrieved evidence without updating their weights.</p>
-
-      <h3>When does a second opinion help?</h3>
-      <p><a href="#evolverouter">EvolveRouter</a> learns which agents to consult for each question. Agreement can be misleading if one agent persuades others to repeat a mistake. My <a href="#counterfactual-graph">calibration method</a> compares the group’s answers with and without discussion to estimate how much to trust its consensus.</p>
-
-      <h3>When should an agent ask the user?</h3>
-      <p>Only you can say whether a shorter flight is worth a higher fare. In <a href="#cleat">CLEAT</a>, I use <b>reinforcement learning</b> during LLM post-training to teach agents when to ask for clarification. For the same request, we compare how well the agent does with and without a follow-up question.</p>
+      <p>I study how LLM agents acquire and use information to make decisions under uncertainty.</p>
+      <ul class="research-interests">
+        <li><strong>Reliable Agentic AI.</strong> I develop methods that help models <a href="#in-context-optimization">use retrieved evidence</a> and <a href="#evolverouter">choose which agents to consult</a>. My work on <a href="#counterfactual-graph">confidence calibration</a> examines when agreement among agents masks shared errors. In <a href="#cleat">CLEAT</a>, I use reinforcement learning during LLM post-training to teach agents when to ask users for clarification.</li>
+        <li><strong>AI for Healthcare.</strong> I build benchmarks to evaluate how models use medical evidence and account for individual needs. <a href="#ritek">RiTeK</a> tests whether models can combine clinical text with facts from medical knowledge graphs. <a href="#glen-bench">GLEN-Bench</a> evaluates whether dietary recommendations fit a person’s health needs and access to food.</li>
+      </ul>
     </div>
     <p class="notice"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>I’m seeking a Summer 2027 internship as a Research Scientist or Applied Scientist. <a href="Jiatan_Huang_resume.pdf">View my CV</a></span></p>
   </section>
